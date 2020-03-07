@@ -21,4 +21,4 @@ forever start fgen /root/node/bin/fgen -p 9090
 
 然后打开浏览器，输入IP + 端口就可以愉快的访问了(*^▽^*)
 
-> 可以通过 `forever list` 查看进程情况， 并通过 `logfile` 查看输入结果
+> 可以通过 `forever list` 查看进程情况， 并通过 `logfile` 查看输出结果
