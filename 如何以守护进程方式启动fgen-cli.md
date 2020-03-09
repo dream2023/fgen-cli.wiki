@@ -8,15 +8,12 @@ npm install forever -g
 ## 基本使用
 
 ```bash
-which fgen
-# /root/node/bin/fgen # 这里是输出fgen的路径
-
-forever start fgen /root/node/bin/fgen
+forever start $(which fgen)
 ```
 
 ## 指定端口
 ```bash
-forever start fgen /root/node/bin/fgen -p 9090
+forever start $(which fgen) -p 9090
 ```
 
 然后打开浏览器，输入IP + 端口就可以愉快的访问了(*^▽^*)
